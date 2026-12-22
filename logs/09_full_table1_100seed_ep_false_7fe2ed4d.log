@@ -1,0 +1,54 @@
+Starting TopPT synthetic reproduction: signals=['f1', 'f2', 'h1', 'h2', 'h3', 'h4'], seeds=100, grid_mode=ep_false, trunc_scale=0.5, workers=2, total_cells=42, total_replicates=4200
+[01/42] f1 none(0.00): elapsed 15.7s
+[02/42] f1 uniform(0.02): elapsed 116.0s
+[03/42] f1 uniform(0.05): elapsed 121.3s
+[04/42] f1 uniform(0.10): elapsed 212.8s
+[05/42] f1 trunc_gauss(0.02): elapsed 230.1s
+[06/42] f1 trunc_gauss(0.05): elapsed 317.4s
+[07/42] f1 trunc_gauss(0.10): elapsed 335.1s
+[08/42] f2 none(0.00): elapsed 335.1s
+[09/42] f2 uniform(0.02): elapsed 487.5s
+[10/42] f2 uniform(0.05): elapsed 487.5s
+[11/42] f2 uniform(0.10): elapsed 605.6s
+[12/42] f2 trunc_gauss(0.02): elapsed 644.7s
+[13/42] f2 trunc_gauss(0.05): elapsed 753.2s
+[14/42] f2 trunc_gauss(0.10): elapsed 788.7s
+[15/42] h1 none(0.00): elapsed 788.7s
+[16/42] h1 uniform(0.02): elapsed 814.4s
+[17/42] h1 uniform(0.05): elapsed 838.8s
+[18/42] h1 uniform(0.10): elapsed 864.9s
+[19/42] h1 trunc_gauss(0.02): elapsed 888.1s
+[20/42] h1 trunc_gauss(0.05): elapsed 914.4s
+[21/42] h1 trunc_gauss(0.10): elapsed 940.4s
+[22/42] h2 none(0.00): elapsed 940.4s
+[23/42] h2 uniform(0.02): elapsed 979.2s
+[24/42] h2 uniform(0.05): elapsed 989.3s
+[25/42] h2 uniform(0.10): elapsed 1029.0s
+[26/42] h2 trunc_gauss(0.02): elapsed 1038.7s
+[27/42] h2 trunc_gauss(0.05): elapsed 1079.8s
+[28/42] h2 trunc_gauss(0.10): elapsed 1090.6s
+[29/42] h3 none(0.00): elapsed 1096.0s
+[30/42] h3 uniform(0.02): elapsed 1132.2s
+[31/42] h3 uniform(0.05): elapsed 1136.8s
+[32/42] h3 uniform(0.10): elapsed 1171.9s
+[33/42] h3 trunc_gauss(0.02): elapsed 1176.3s
+[34/42] h3 trunc_gauss(0.05): elapsed 1212.0s
+[35/42] h3 trunc_gauss(0.10): elapsed 1217.8s
+[36/42] h4 none(0.00): elapsed 1228.0s
+[37/42] h4 uniform(0.02): elapsed 1291.7s
+[38/42] h4 uniform(0.05): elapsed 1294.6s
+[39/42] h4 uniform(0.10): elapsed 1351.3s
+[40/42] h4 trunc_gauss(0.02): elapsed 1366.7s
+[41/42] h4 trunc_gauss(0.05): elapsed 1420.8s
+[42/42] h4 trunc_gauss(0.10): elapsed 1427.2s
+
+Finished in 1427.2s. Saved outputs to results/table1_ep_false/
+
+Combined Table 1 Summary:
+signal        class  raw_toppt_diam_rate  robust_toppt_diam_rate  raw_toppt_rad_rate  robust_toppt_rad_rate  gls_rate  fisher_g_rate  perm_rate  paper_raw_toppt  paper_robust_toppt
+    f1     periodic                1.000                   0.714               0.867                  0.143     1.000          1.000      1.000            1.000               0.699
+    f2     periodic                1.000                   0.429               0.000                  0.000     1.000          1.000      1.000            1.000               0.457
+    h1 non-periodic                0.000                   0.000               0.000                  0.000     1.000          1.000      1.000            0.000               0.000
+    h2 non-periodic                0.000                   0.000               0.000                  0.000     1.000          1.000      1.000            0.000               0.000
+    h3 non-periodic                0.000                   0.000               0.000                  0.000     1.000          1.000      1.000            0.000               0.000
+    h4 non-periodic                0.000                   0.000               0.000                  0.000     1.000          1.000      1.000            0.000               0.000

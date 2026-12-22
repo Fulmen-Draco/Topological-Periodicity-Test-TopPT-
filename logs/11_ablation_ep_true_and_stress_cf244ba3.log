@@ -1,0 +1,44 @@
+Starting TopPT synthetic reproduction: signals=['f1', 'f2'], seeds=50, grid_mode=ep_true, trunc_scale=0.5, workers=2, total_cells=14, total_replicates=700
+[01/14] f1 none(0.00): elapsed 8.4s
+[02/14] f1 uniform(0.02): elapsed 58.4s
+[03/14] f1 uniform(0.05): elapsed 61.7s
+[04/14] f1 uniform(0.10): elapsed 107.4s
+[05/14] f1 trunc_gauss(0.02): elapsed 117.8s
+[06/14] f1 trunc_gauss(0.05): elapsed 162.0s
+[07/14] f1 trunc_gauss(0.10): elapsed 171.1s
+[08/14] f2 none(0.00): elapsed 171.1s
+[09/14] f2 uniform(0.02): elapsed 251.7s
+[10/14] f2 uniform(0.05): elapsed 251.7s
+[11/14] f2 uniform(0.10): elapsed 309.6s
+[12/14] f2 trunc_gauss(0.02): elapsed 333.8s
+[13/14] f2 trunc_gauss(0.05): elapsed 386.9s
+[14/14] f2 trunc_gauss(0.10): elapsed 398.0s
+
+Finished in 398.0s. Saved outputs to results/ablation_ep_true/
+
+Combined Table 1 Summary:
+signal    class  raw_toppt_diam_rate  robust_toppt_diam_rate  raw_toppt_rad_rate  robust_toppt_rad_rate  gls_rate  fisher_g_rate  perm_rate  paper_raw_toppt  paper_robust_toppt
+    f1 periodic                1.000                   0.709               0.600                  0.017     1.000          1.000      1.000            1.000               0.699
+    f2 periodic                1.000                   0.194               0.031                  0.000     1.000          1.000      1.000            1.000               0.457
+Starting TopPT synthetic reproduction: signals=['g1', 'g2'], seeds=50, grid_mode=ep_false, trunc_scale=0.5, workers=2, total_cells=14, total_replicates=700
+[01/14] g1 none(0.00): elapsed 9.1s
+[02/14] g1 uniform(0.02): elapsed 71.4s
+[03/14] g1 uniform(0.05): elapsed 71.4s
+[04/14] g1 uniform(0.10): elapsed 103.6s
+[05/14] g1 trunc_gauss(0.02): elapsed 148.8s
+[06/14] g1 trunc_gauss(0.05): elapsed 154.5s
+[07/14] g1 trunc_gauss(0.10): elapsed 198.1s
+[08/14] g2 none(0.00): elapsed 198.1s
+[09/14] g2 uniform(0.02): elapsed 213.7s
+[10/14] g2 uniform(0.05): elapsed 248.8s
+[11/14] g2 uniform(0.10): elapsed 261.9s
+[12/14] g2 trunc_gauss(0.02): elapsed 299.4s
+[13/14] g2 trunc_gauss(0.05): elapsed 312.2s
+[14/14] g2 trunc_gauss(0.10): elapsed 337.3s
+
+Finished in 337.3s. Saved outputs to results/calibration_stress/
+
+Combined Table 1 Summary:
+signal  class  raw_toppt_diam_rate  robust_toppt_diam_rate  raw_toppt_rad_rate  robust_toppt_rad_rate  gls_rate  fisher_g_rate  perm_rate  paper_raw_toppt  paper_robust_toppt
+    g1 stress                0.737                   0.129               0.000                  0.000     1.000          1.000      1.000            0.791               0.137
+    g2 stress                1.000                   0.714               1.000                  0.143     1.000          1.000      1.000            1.000               0.714

@@ -1,0 +1,38 @@
+
+f1 (ep_false=True): RAW=1.000, ROB=0.714
+  ('none', 0.0)     : raw=1.00 rob=1.00
+  ('unif', 0.02)    : raw=1.00 rob=1.00
+  ('unif', 0.05)    : raw=1.00 rob=1.00
+  ('unif', 0.1)     : raw=1.00 rob=0.00
+  ('trunc2', 0.02)  : raw=1.00 rob=1.00
+  ('trunc2', 0.05)  : raw=1.00 rob=1.00
+  ('trunc2', 0.1)   : raw=1.00 rob=0.00
+
+f2 (ep_false=True): RAW=1.000, ROB=0.429
+  ('none', 0.0)     : raw=1.00 rob=1.00
+  ('unif', 0.02)    : raw=1.00 rob=1.00
+  ('unif', 0.05)    : raw=1.00 rob=0.00
+  ('unif', 0.1)     : raw=1.00 rob=0.00
+  ('trunc2', 0.02)  : raw=1.00 rob=1.00
+  ('trunc2', 0.05)  : raw=1.00 rob=0.00
+  ('trunc2', 0.1)   : raw=1.00 rob=0.00
+
+g1 (ep_false=True): RAW=0.752, ROB=0.133
+  ('none', 0.0)     : raw=1.00 rob=0.93
+  ('unif', 0.02)    : raw=0.97 rob=0.00
+  ('unif', 0.05)    : raw=0.77 rob=0.00
+  ('unif', 0.1)     : raw=0.07 rob=0.00
+  ('trunc2', 0.02)  : raw=1.00 rob=0.00
+  ('trunc2', 0.05)  : raw=0.93 rob=0.00
+  ('trunc2', 0.1)   : raw=0.53 rob=0.00
+
+g2 (ep_false=True): RAW=1.000, ROB=0.714
+  ('none', 0.0)     : raw=1.00 rob=1.00
+  ('unif', 0.02)    : raw=1.00 rob=1.00
+  ('unif', 0.05)    : raw=1.00 rob=1.00
+  ('unif', 0.1)     : raw=1.00 rob=0.00
+  ('trunc2', 0.02)  : raw=1.00 rob=1.00
+  ('trunc2', 0.05)  : raw=1.00 rob=1.00
+  ('trunc2', 0.1)   : raw=1.00 rob=0.00
+
+Elapsed: 373.2s

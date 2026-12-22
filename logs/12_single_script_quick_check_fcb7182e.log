@@ -1,0 +1,162 @@
+=== VR Stability Constant Check (20-gon R=1.0 vs R=1.2, exact d_H=0.2) ===
+  d_H(X, Y)                   = 0.200000
+  Raw ripser (diameter VR) d_B = 0.356403  (d_B / d_H = 1.782013 > 1; violates d_B <= d_H)
+  ripser / 2 (radius VR)   d_B = 0.178201  (d_B / d_H = 0.891006 <= 1; satisfies Def. B.2)
+
+>>> Starting suite 'Table 1 Primary (ep_false, 6 signals x 7 bounded-error settings)': signals=['f1', 'f2', 'h1', 'h2', 'h3', 'h4'], seeds=2, grid_mode=ep_false, replicates=84, workers=2
+  [01/42] f1 none(0.00) elapsed=1.3s
+  [02/42] f1 uniform(0.02) elapsed=2.2s
+  [03/42] f1 uniform(0.05) elapsed=3.4s
+  [04/42] f1 uniform(0.10) elapsed=4.2s
+  [05/42] f1 trunc_gauss(0.02) elapsed=5.6s
+  [06/42] f1 trunc_gauss(0.05) elapsed=6.2s
+  [07/42] f1 trunc_gauss(0.10) elapsed=7.6s
+  [08/42] f2 none(0.00) elapsed=8.0s
+  [09/42] f2 uniform(0.02) elapsed=10.7s
+  [10/42] f2 uniform(0.05) elapsed=10.8s
+  [11/42] f2 uniform(0.10) elapsed=13.3s
+  [12/42] f2 trunc_gauss(0.02) elapsed=13.9s
+  [13/42] f2 trunc_gauss(0.05) elapsed=16.2s
+  [14/42] f2 trunc_gauss(0.10) elapsed=16.9s
+  [15/42] h1 none(0.00) elapsed=16.9s
+  [16/42] h1 uniform(0.02) elapsed=17.6s
+  [17/42] h1 uniform(0.05) elapsed=17.8s
+  [18/42] h1 uniform(0.10) elapsed=18.6s
+  [19/42] h1 trunc_gauss(0.02) elapsed=18.7s
+  [20/42] h1 trunc_gauss(0.05) elapsed=19.4s
+  [21/42] h1 trunc_gauss(0.10) elapsed=19.7s
+  [22/42] h2 none(0.00) elapsed=20.0s
+  [23/42] h2 uniform(0.02) elapsed=20.6s
+  [24/42] h2 uniform(0.05) elapsed=21.1s
+  [25/42] h2 uniform(0.10) elapsed=21.6s
+  [26/42] h2 trunc_gauss(0.02) elapsed=22.1s
+  [27/42] h2 trunc_gauss(0.05) elapsed=22.6s
+  [28/42] h2 trunc_gauss(0.10) elapsed=23.1s
+  [29/42] h3 none(0.00) elapsed=23.2s
+  [30/42] h3 uniform(0.02) elapsed=23.9s
+  [31/42] h3 uniform(0.05) elapsed=23.9s
+  [32/42] h3 uniform(0.10) elapsed=24.6s
+  [33/42] h3 trunc_gauss(0.02) elapsed=24.8s
+  [34/42] h3 trunc_gauss(0.05) elapsed=25.3s
+  [35/42] h3 trunc_gauss(0.10) elapsed=25.5s
+  [36/42] h4 none(0.00) elapsed=26.2s
+  [37/42] h4 uniform(0.02) elapsed=27.1s
+  [38/42] h4 uniform(0.05) elapsed=27.4s
+  [39/42] h4 uniform(0.10) elapsed=28.3s
+  [40/42] h4 trunc_gauss(0.02) elapsed=28.8s
+  [41/42] h4 trunc_gauss(0.05) elapsed=29.6s
+  [42/42] h4 trunc_gauss(0.10) elapsed=29.9s
+
+=== Table 1 Primary (ep_false, 6 signals x 7 bounded-error settings) (84 replicates) ===
+Sig  Class        | Raw(Diam)           Rob(Diam)           | Raw(Rad)            Rob(Rad)            | GLS/Fg/Perm | Paper(Raw/Rob)
+------------------------------------------------------------------------------------------------------------------------------------
+f1   periodic     | 1.000 [0.785,1.000] 0.714 [0.454,0.883] | 0.929 [0.685,0.987] 0.143 [0.040,0.399] | 1.00/1.00/1.00 | 1.000 / 0.699
+f2   periodic     | 1.000 [0.785,1.000] 0.429 [0.214,0.674] | 0.000 [0.000,0.215] 0.000 [0.000,0.215] | 1.00/1.00/1.00 | 1.000 / 0.457
+h1   non-periodic | 0.000 [0.000,0.215] 0.000 [0.000,0.215] | 0.000 [0.000,0.215] 0.000 [0.000,0.215] | 1.00/1.00/1.00 | 0.000 / 0.000
+h2   non-periodic | 0.000 [0.000,0.215] 0.000 [0.000,0.215] | 0.000 [0.000,0.215] 0.000 [0.000,0.215] | 1.00/1.00/1.00 | 0.000 / 0.000
+h3   non-periodic | 0.000 [0.000,0.215] 0.000 [0.000,0.215] | 0.000 [0.000,0.215] 0.000 [0.000,0.215] | 1.00/1.00/1.00 | 0.000 / 0.000
+h4   non-periodic | 0.000 [0.000,0.215] 0.000 [0.000,0.215] | 0.000 [0.000,0.215] 0.000 [0.000,0.215] | 1.00/1.00/1.00 | 0.000 / 0.000
+
+Paired-Arm Comparisons:
+  Raw(Diam) - Rob(Diam):
+    f1  : diff=+0.2857 (SE=0.0000), discordance=(n10=4, n01=0), McNemar p=1.250e-01
+    f2  : diff=+0.5714 (SE=0.0000), discordance=(n10=8, n01=0), McNemar p=7.812e-03
+    h1  : diff=+0.0000 (SE=0.0000), discordance=(n10=0, n01=0), McNemar p=1.000e+00
+    h2  : diff=+0.0000 (SE=0.0000), discordance=(n10=0, n01=0), McNemar p=1.000e+00
+    h3  : diff=+0.0000 (SE=0.0000), discordance=(n10=0, n01=0), McNemar p=1.000e+00
+    h4  : diff=+0.0000 (SE=0.0000), discordance=(n10=0, n01=0), McNemar p=1.000e+00
+  Raw(Diam) - Raw(Rad):
+    f1  : diff=+0.0714 (SE=0.0714), discordance=(n10=1, n01=0), McNemar p=1.000e+00
+    f2  : diff=+1.0000 (SE=0.0000), discordance=(n10=14, n01=0), McNemar p=1.221e-04
+    h1  : diff=+0.0000 (SE=0.0000), discordance=(n10=0, n01=0), McNemar p=1.000e+00
+    h2  : diff=+0.0000 (SE=0.0000), discordance=(n10=0, n01=0), McNemar p=1.000e+00
+    h3  : diff=+0.0000 (SE=0.0000), discordance=(n10=0, n01=0), McNemar p=1.000e+00
+    h4  : diff=+0.0000 (SE=0.0000), discordance=(n10=0, n01=0), McNemar p=1.000e+00
+  Rob(Diam) - Rob(Rad):
+    f1  : diff=+0.5714 (SE=0.0000), discordance=(n10=8, n01=0), McNemar p=7.812e-03
+    f2  : diff=+0.4286 (SE=0.0000), discordance=(n10=6, n01=0), McNemar p=3.125e-02
+    h1  : diff=+0.0000 (SE=0.0000), discordance=(n10=0, n01=0), McNemar p=1.000e+00
+    h2  : diff=+0.0000 (SE=0.0000), discordance=(n10=0, n01=0), McNemar p=1.000e+00
+    h3  : diff=+0.0000 (SE=0.0000), discordance=(n10=0, n01=0), McNemar p=1.000e+00
+    h4  : diff=+0.0000 (SE=0.0000), discordance=(n10=0, n01=0), McNemar p=1.000e+00
+  GLS - Raw(Diam):
+    f1  : diff=+0.0000 (SE=0.0000), discordance=(n10=0, n01=0), McNemar p=1.000e+00
+    f2  : diff=+0.0000 (SE=0.0000), discordance=(n10=0, n01=0), McNemar p=1.000e+00
+    h1  : diff=+1.0000 (SE=0.0000), discordance=(n10=14, n01=0), McNemar p=1.221e-04
+    h2  : diff=+1.0000 (SE=0.0000), discordance=(n10=14, n01=0), McNemar p=1.221e-04
+    h3  : diff=+1.0000 (SE=0.0000), discordance=(n10=14, n01=0), McNemar p=1.221e-04
+    h4  : diff=+1.0000 (SE=0.0000), discordance=(n10=14, n01=0), McNemar p=1.221e-04
+
+>>> Starting suite 'Ablation: Grid Aliasing (ep_true, periodic f1 & f2)': signals=['f1', 'f2'], seeds=2, grid_mode=ep_true, replicates=28, workers=2
+  [01/14] f1 none(0.00) elapsed=1.3s
+  [02/14] f1 uniform(0.02) elapsed=2.2s
+  [03/14] f1 uniform(0.05) elapsed=3.5s
+  [04/14] f1 uniform(0.10) elapsed=4.1s
+  [05/14] f1 trunc_gauss(0.02) elapsed=5.7s
+  [06/14] f1 trunc_gauss(0.05) elapsed=6.3s
+  [07/14] f1 trunc_gauss(0.10) elapsed=7.7s
+  [08/14] f2 none(0.00) elapsed=8.1s
+  [09/14] f2 uniform(0.02) elapsed=11.1s
+  [10/14] f2 uniform(0.05) elapsed=11.1s
+  [11/14] f2 uniform(0.10) elapsed=13.7s
+  [12/14] f2 trunc_gauss(0.02) elapsed=14.4s
+  [13/14] f2 trunc_gauss(0.05) elapsed=16.8s
+  [14/14] f2 trunc_gauss(0.10) elapsed=17.1s
+
+=== Ablation: Grid Aliasing (ep_true, periodic f1 & f2) (28 replicates) ===
+Sig  Class        | Raw(Diam)           Rob(Diam)           | Raw(Rad)            Rob(Rad)            | GLS/Fg/Perm | Paper(Raw/Rob)
+------------------------------------------------------------------------------------------------------------------------------------
+f1   periodic     | 1.000 [0.785,1.000] 0.714 [0.454,0.883] | 0.429 [0.214,0.674] 0.000 [0.000,0.215] | 1.00/1.00/1.00 | 1.000 / 0.699
+f2   periodic     | 1.000 [0.785,1.000] 0.214 [0.076,0.476] | 0.000 [0.000,0.215] 0.000 [0.000,0.215] | 1.00/1.00/1.00 | 1.000 / 0.457
+
+Paired-Arm Comparisons:
+  Raw(Diam) - Rob(Diam):
+    f1  : diff=+0.2857 (SE=0.0000), discordance=(n10=4, n01=0), McNemar p=1.250e-01
+    f2  : diff=+0.7857 (SE=0.0714), discordance=(n10=11, n01=0), McNemar p=9.766e-04
+  Raw(Diam) - Raw(Rad):
+    f1  : diff=+0.5714 (SE=0.1010), discordance=(n10=8, n01=0), McNemar p=7.812e-03
+    f2  : diff=+1.0000 (SE=0.0000), discordance=(n10=14, n01=0), McNemar p=1.221e-04
+  Rob(Diam) - Rob(Rad):
+    f1  : diff=+0.7143 (SE=0.0000), discordance=(n10=10, n01=0), McNemar p=1.953e-03
+    f2  : diff=+0.2143 (SE=0.0714), discordance=(n10=3, n01=0), McNemar p=2.500e-01
+  GLS - Raw(Diam):
+    f1  : diff=+0.0000 (SE=0.0000), discordance=(n10=0, n01=0), McNemar p=1.000e+00
+    f2  : diff=+0.0000 (SE=0.0000), discordance=(n10=0, n01=0), McNemar p=1.000e+00
+
+>>> Starting suite 'Out-of-Table Calibration: Appendix Table 3 Stress Signals (g1 & g2)': signals=['g1', 'g2'], seeds=2, grid_mode=ep_false, replicates=28, workers=2
+  [01/14] g1 none(0.00) elapsed=2.2s
+  [02/14] g1 uniform(0.02) elapsed=3.4s
+  [03/14] g1 uniform(0.05) elapsed=4.5s
+  [04/14] g1 uniform(0.10) elapsed=6.3s
+  [05/14] g1 trunc_gauss(0.02) elapsed=7.4s
+  [06/14] g1 trunc_gauss(0.05) elapsed=8.1s
+  [07/14] g1 trunc_gauss(0.10) elapsed=9.2s
+  [08/14] g2 none(0.00) elapsed=9.3s
+  [09/14] g2 uniform(0.02) elapsed=11.1s
+  [10/14] g2 uniform(0.05) elapsed=11.3s
+  [11/14] g2 uniform(0.10) elapsed=13.1s
+  [12/14] g2 trunc_gauss(0.02) elapsed=13.4s
+  [13/14] g2 trunc_gauss(0.05) elapsed=15.0s
+  [14/14] g2 trunc_gauss(0.10) elapsed=15.3s
+
+=== Out-of-Table Calibration: Appendix Table 3 Stress Signals (g1 & g2) (28 replicates) ===
+Sig  Class        | Raw(Diam)           Rob(Diam)           | Raw(Rad)            Rob(Rad)            | GLS/Fg/Perm | Paper(Raw/Rob)
+------------------------------------------------------------------------------------------------------------------------------------
+g1   stress       | 0.857 [0.601,0.960] 0.143 [0.040,0.399] | 0.000 [0.000,0.215] 0.000 [0.000,0.215] | 1.00/1.00/1.00 | 0.791 / 0.137
+g2   stress       | 1.000 [0.785,1.000] 0.714 [0.454,0.883] | 1.000 [0.785,1.000] 0.143 [0.040,0.399] | 1.00/1.00/1.00 | 1.000 / 0.714
+
+Paired-Arm Comparisons:
+  Raw(Diam) - Rob(Diam):
+    g1  : diff=+0.7143 (SE=0.0000), discordance=(n10=10, n01=0), McNemar p=1.953e-03
+    g2  : diff=+0.2857 (SE=0.0000), discordance=(n10=4, n01=0), McNemar p=1.250e-01
+  Raw(Diam) - Raw(Rad):
+    g1  : diff=+0.8571 (SE=0.0000), discordance=(n10=12, n01=0), McNemar p=4.883e-04
+    g2  : diff=+0.0000 (SE=0.0000), discordance=(n10=0, n01=0), McNemar p=1.000e+00
+  Rob(Diam) - Rob(Rad):
+    g1  : diff=+0.1429 (SE=0.0000), discordance=(n10=2, n01=0), McNemar p=5.000e-01
+    g2  : diff=+0.5714 (SE=0.0000), discordance=(n10=8, n01=0), McNemar p=7.812e-03
+  GLS - Raw(Diam):
+    g1  : diff=+0.1429 (SE=0.0000), discordance=(n10=2, n01=0), McNemar p=5.000e-01
+    g2  : diff=+0.0000 (SE=0.0000), discordance=(n10=0, n01=0), McNemar p=1.000e+00
+
+All reproduction suites completed. Outputs saved under: /tmp/reproduce_quick_test/

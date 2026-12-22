@@ -1,0 +1,18 @@
+
+=== f1 === DIAM: raw=1.000, rob=0.697 | RAD: raw=0.623, rob=0.017
+  ('none', 0.0)     : diam raw=1.00 rob=1.00 | mean c_hat=1.199 mean p_diam=5.165 mean 2*c_err=2.549
+  ('unif', 0.02)    : diam raw=1.00 rob=1.00 | mean c_hat=1.204 mean p_diam=5.117 mean 2*c_err=3.475
+  ('unif', 0.05)    : diam raw=1.00 rob=0.88 | mean c_hat=1.252 mean p_diam=5.043 mean 2*c_err=4.945
+  ('unif', 0.1)     : diam raw=1.00 rob=0.00 | mean c_hat=1.319 mean p_diam=4.882 mean 2*c_err=7.372
+  ('trunc2', 0.02)  : diam raw=1.00 rob=1.00 | mean c_hat=1.221 mean p_diam=5.131 mean 2*c_err=3.509
+  ('trunc2', 0.05)  : diam raw=1.00 rob=1.00 | mean c_hat=1.197 mean p_diam=5.070 mean 2*c_err=4.836
+  ('trunc2', 0.1)   : diam raw=1.00 rob=0.00 | mean c_hat=1.269 mean p_diam=4.956 mean 2*c_err=7.271
+
+=== f2 === DIAM: raw=1.000, rob=0.194 | RAD: raw=0.029, rob=0.000
+  ('none', 0.0)     : diam raw=1.00 rob=1.00 | mean c_hat=2.761 mean p_diam=6.698 mean 2*c_err=5.804
+  ('unif', 0.02)    : diam raw=1.00 rob=0.04 | mean c_hat=2.754 mean p_diam=6.667 mean 2*c_err=6.706
+  ('unif', 0.05)    : diam raw=1.00 rob=0.12 | mean c_hat=2.667 mean p_diam=6.620 mean 2*c_err=7.907
+  ('unif', 0.1)     : diam raw=1.00 rob=0.00 | mean c_hat=2.742 mean p_diam=6.539 mean 2*c_err=10.349
+  ('trunc2', 0.02)  : diam raw=1.00 rob=0.12 | mean c_hat=2.658 mean p_diam=6.672 mean 2*c_err=6.514
+  ('trunc2', 0.05)  : diam raw=1.00 rob=0.08 | mean c_hat=2.700 mean p_diam=6.640 mean 2*c_err=7.972
+  ('trunc2', 0.1)   : diam raw=1.00 rob=0.00 | mean c_hat=2.774 mean p_diam=6.582 mean 2*c_err=10.411

@@ -1,0 +1,14 @@
+=== System & Runtime Environment ===
+OS: Linux sandbox-host 7.0.0-1017-gcp #19~24.04.1-Ubuntu SMP PREEMPT Thu Oct 29 22:34:06 UTC 2026 x86_64 x86_64 x86_64 GNU/Linux
+PRETTY_NAME="Ubuntu 24.04.5 LTS"
+NAME="Ubuntu"
+VERSION_ID="24.04"
+VERSION="24.04.5 LTS (Noble Numbat)"
+CPUs: 2
+Python: Python 3.12.3
+uv: uv 0.12.23 (x86_64-unknown-linux-gnu)
+
+=== Recreate Environment ===
+uv venv .venv
+uv pip install --python .venv/bin/python -r submission/requirements.txt
+.venv/bin/python submission/reproduce.py --out-dir ./repro_outputs --workers 2

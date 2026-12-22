@@ -1,0 +1,41 @@
+{
+  "claim_id": "2512.06324/table-1",
+  "arxiv_id": "2512.06324",
+  "title": "Topological Periodicity Test (TopPT) via Confidence Bound of Time-Delay Embeddings",
+  "source": "Table 1",
+  "verdict": "inconclusive",
+  "entrypoint": "python reproduce.py --out-dir ./repro_outputs --workers 2",
+  "hardware": "2x CPU (x86_64 Linux, no GPU required)",
+  "runtime_min": 23.8,
+  "replicates_per_signal": 700,
+  "total_replicates": 4200,
+  "reported": {
+    "f1": {"raw_toppt": 1.000, "robust_toppt": 0.699, "gls": 1.000, "fisher_g": 1.000, "perm": 1.000},
+    "f2": {"raw_toppt": 1.000, "robust_toppt": 0.457, "gls": 1.000, "fisher_g": 1.000, "perm": 1.000},
+    "h1": {"raw_toppt": 0.000, "robust_toppt": 0.000, "gls": 1.000, "fisher_g": 1.000, "perm": 1.000},
+    "h2": {"raw_toppt": 0.000, "robust_toppt": 0.000, "gls": 1.000, "fisher_g": 1.000, "perm": 1.000},
+    "h3": {"raw_toppt": 0.000, "robust_toppt": 0.000, "gls": 1.000, "fisher_g": 1.000, "perm": 1.000},
+    "h4": {"raw_toppt": 0.000, "robust_toppt": 0.000, "gls": 1.000, "fisher_g": 1.000, "perm": 1.000}
+  },
+  "measured_diameter_vr": {
+    "f1": {"raw_toppt": 1.000, "robust_toppt": 0.714, "gls": 1.000, "fisher_g": 1.000, "perm": 1.000},
+    "f2": {"raw_toppt": 1.000, "robust_toppt": 0.429, "gls": 1.000, "fisher_g": 1.000, "perm": 1.000},
+    "h1": {"raw_toppt": 0.000, "robust_toppt": 0.000, "gls": 1.000, "fisher_g": 1.000, "perm": 1.000},
+    "h2": {"raw_toppt": 0.000, "robust_toppt": 0.000, "gls": 1.000, "fisher_g": 1.000, "perm": 1.000},
+    "h3": {"raw_toppt": 0.000, "robust_toppt": 0.000, "gls": 1.000, "fisher_g": 1.000, "perm": 1.000},
+    "h4": {"raw_toppt": 0.000, "robust_toppt": 0.000, "gls": 1.000, "fisher_g": 1.000, "perm": 1.000}
+  },
+  "measured_radius_vr_def_b2": {
+    "f1": {"raw_toppt": 0.867, "robust_toppt": 0.143, "gls": 1.000, "fisher_g": 1.000, "perm": 1.000},
+    "f2": {"raw_toppt": 0.000, "robust_toppt": 0.000, "gls": 1.000, "fisher_g": 1.000, "perm": 1.000},
+    "h1": {"raw_toppt": 0.000, "robust_toppt": 0.000, "gls": 1.000, "fisher_g": 1.000, "perm": 1.000},
+    "h2": {"raw_toppt": 0.000, "robust_toppt": 0.000, "gls": 1.000, "fisher_g": 1.000, "perm": 1.000},
+    "h3": {"raw_toppt": 0.000, "robust_toppt": 0.000, "gls": 1.000, "fisher_g": 1.000, "perm": 1.000},
+    "h4": {"raw_toppt": 0.000, "robust_toppt": 0.000, "gls": 1.000, "fisher_g": 1.000, "perm": 1.000}
+  },
+  "stability_constant_check": {
+    "hausdorff_distance": 0.2,
+    "diameter_vr_bottleneck_ratio": 1.782013,
+    "radius_vr_bottleneck_ratio": 0.891006
+  }
+}

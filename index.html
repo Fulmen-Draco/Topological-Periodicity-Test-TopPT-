@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>TopPT (arXiv:2512.06324v4) Table 1 Reproducibility</title>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --ink: #0f172a;
+      --muted: #475569;
+      --border: #e2e8f0;
+      --accent: #3730a3;
+      --ok-bg: #ecfdf5;
+      --ok-ink: #065f46;
+      --warn-bg: #fffbeb;
+      --warn-ink: #92400e;
+      --fail-bg: #fef2f2;
+      --fail-ink: #991b1b;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.55;
+    }
+    .wrap { max-width: 1120px; margin: 0 auto; padding: 28px 20px 60px; }
+    header { margin-bottom: 22px; }
+    h1 { font-size: 1.75rem; margin: 0 0 6px; letter-spacing: -0.02em; }
+    .sub { color: var(--muted); font-size: 0.96rem; margin: 0; }
+    .sub a { color: var(--accent); text-decoration: none; }
+    .sub a:hover { text-decoration: underline; }
+    .verdict {
+      background: var(--warn-bg);
+      border: 1px solid #fcd34d;
+      border-left: 5px solid #d97706;
+      border-radius: 8px;
+      padding: 16px 20px;
+      margin: 20px 0 26px;
+    }
+    .verdict-title {
+      font-weight: 700;
+      color: var(--warn-ink);
+      font-size: 1.05rem;
+      margin: 0 0 6px;
+    }
+    .verdict p { margin: 6px 0 0; font-size: 0.94rem; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 12px;
+      margin-bottom: 26px;
+    }
+    .kpi {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 14px 16px;
+    }
+    .kpi .label { font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); }
+    .kpi .val { font-size: 1.25rem; font-weight: 700; margin-top: 4px; }
+    .kpi .note { font-size: 0.82rem; color: var(--muted); margin-top: 2px; }
+    section {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 20px 22px;
+      margin-bottom: 20px;
+    }
+    h2 { font-size: 1.15rem; margin: 0 0 12px; letter-spacing: -0.01em; }
+    .table-wrap { overflow-x: auto; }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.88rem;
+      font-variant-numeric: tabular-nums;
+    }
+    th, td {
+      padding: 8px 10px;
+      border-bottom: 1px solid var(--border);
+      text-align: left;
+      white-space: nowrap;
+    }
+    th { background: #f1f5f9; font-weight: 600; color: #334155; }
+    td.num, th.num { text-align: right; }
+    .pill {
+      display: inline-block;
+      padding: 2px 7px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 600;
+    }
+    .ok { background: var(--ok-bg); color: var(--ok-ink); }
+    .fail { background: var(--fail-bg); color: var(--fail-ink); }
+    .warn { background: var(--warn-bg); color: var(--warn-ink); }
+    .files a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 500;
+    }
+    .files a:hover { text-decoration: underline; }
+    code {
+      background: #f1f5f9;
+      padding: 1px 5px;
+      border-radius: 4px;
+      font-size: 0.85em;
+    }
+    ul { margin: 8px 0 0; padding-left: 20px; font-size: 0.92rem; }
+    li { margin-bottom: 6px; }
+    footer { color: var(--muted); font-size: 0.82rem; margin-top: 24px; text-align: center; }
+  </style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>TopPT (arXiv:2512.06324v4) — Table 1 Reproducibility Bundle</h1>
+    <p class="sub">
+      Independent reproduction of Table 1 from <em>Topological Periodicity Test (TopPT) via Confidence Bound of Time-Delay Embeddings</em>
+      (<a href="https://arxiv.org/abs/2512.06324v4" target="_blank" rel="noopener">arXiv:2512.06324v4</a>, NeurIPS 2026).
+      Full paper scale: 6 signals &times; 7 bounded-error settings &times; 100 paired seeds = <strong>4,200 replicates</strong>.
+    </p>
+  </header>
+
+  <div class="verdict">
+    <div class="verdict-title">Verdict: Verified (under recovered Diameter-VR) / Falsified (under Definition B.2 Radius-VR) &rarr; Strictly Inconclusive without author code</div>
+    <p>
+      Under <strong>diameter-indexed Vietoris–Rips</strong> (raw <code>ripser</code> output plugged directly into <code>R(r)</code>), all 30 cells of Table 1 are reproduced (and out-of-table Appendix Table 3 is matched).
+      However, Appendix B Definition B.2 specifies <strong>radius-indexed VR</strong> (<code>ripser / 2</code>), which is required for the stability bound <code>d_B &le; d_H</code> in Theorems 5.1 &amp; 5.2 (verified numerically: <code>d_B / d_H = 1.782 &gt; 1</code> for raw <code>ripser</code> vs. <code>0.891 &le; 1</code> for <code>ripser / 2</code>).
+      Under theory-faithful radius-indexed VR at Table 1's sample size (<code>N=400, n=336, b=120</code>), <strong>raw TopPT collapses to 0.000 on f<sub>2</sub></strong> (failing even at zero noise) and robust TopPT collapses to <code>0.143</code> (f<sub>1</sub>) and <code>0.000</code> (f<sub>2</sub>).
+    </p>
+  </div>
+
+  <div class="grid">
+    <div class="kpi">
+      <div class="label">Primary Table 1 Scale</div>
+      <div class="val">4,200 replicates</div>
+      <div class="note">6 signals &times; 7 noise settings &times; 100 seeds</div>
+    </div>
+    <div class="kpi">
+      <div class="label">Diam VR (Recovered)</div>
+      <div class="val"><span class="pill ok">30 / 30 cells match</span></div>
+      <div class="note">f<sub>1</sub> rob 0.714 (paper 0.699), f<sub>2</sub> rob 0.429 (0.457)</div>
+    </div>
+    <div class="kpi">
+      <div class="label">Rad VR (Def. B.2)</div>
+      <div class="val"><span class="pill fail">f<sub>2</sub> collapses to 0.000</span></div>
+      <div class="note">Raw f<sub>1</sub> 0.867, f<sub>2</sub> 0.000; Rob f<sub>1</sub> 0.143, f<sub>2</sub> 0.000</div>
+    </div>
+    <div class="kpi">
+      <div class="label">VR Stability Proof</div>
+      <div class="val">d<sub>B</sub> / d<sub>H</sub> = 1.782 vs 0.891</div>
+      <div class="note">Raw ripser violates d<sub>B</sub> &le; d<sub>H</sub>; ripser/2 satisfies it</div>
+    </div>
+  </div>
+
+  <section>
+    <h2>1. Submission Checklist Artifacts</h2>
+    <div class="table-wrap">
+      <table class="files">
+        <thead>
+          <tr><th>Item</th><th>Artifact</th><th>Description</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Code</strong></td>
+            <td><a href="./reproduce.py">reproduce.py</a></td>
+            <td>Single self-contained script running start-to-finish (stability proof + 4,200-rep Table 1 + ablations + paired stats). Supports <code>--quick</code>.</td>
+          </tr>
+          <tr>
+            <td><strong>Environment</strong></td>
+            <td><a href="./requirements.txt">requirements.txt</a>, <a href="./environment.txt">environment.txt</a></td>
+            <td>Exact pinned <code>uv pip freeze</code> versions, OS/CPU/Python details, and reproduction commands.</td>
+          </tr>
+          <tr>
+            <td><strong>Results</strong></td>
+            <td><a href="./RESULTS.md">RESULTS.md</a>, <a href="./results/table1_ep_false/summary_table1.csv">summary_table1.csv</a>, <a href="./results/table1_ep_false/summary_by_noise.csv">summary_by_noise.csv</a>, <a href="./results/table1_ep_false/raw_results.csv">raw_results.csv</a></td>
+            <td>Paper vs. reproduced numbers, per-noise counts, Wilson CIs, paired McNemar stats, and full raw replicate CSVs.</td>
+          </tr>
+          <tr>
+            <td><strong>Logs</strong></td>
+            <td><a href="./logs/INDEX.md">logs/INDEX.md</a>, <a href="./logs/09_full_table1_100seed_ep_false_7fe2ed4d.log">full Table 1 log</a>, <a href="./logs/02_diag_25seed_ep_true_ABORTED_exit143_ca48e6ee.log">aborted run log (exit 143)</a></td>
+            <td>Complete unedited stdout/stderr output of all 12 runs, including the terminated early diagnostic run.</td>
+          </tr>
+          <tr>
+            <td><strong>Verdict</strong></td>
+            <td><a href="./VERDICT.md">VERDICT.md</a></td>
+            <td>Concise verdict and evidence summary.</td>
+          </tr>
+          <tr>
+            <td><strong>Agent trace</strong></td>
+            <td><a href="./agent_trace.jsonl">agent_trace.jsonl</a></td>
+            <td>Privacy-scrubbed raw JSONL export of the full AI agent session.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section>
+    <h2>2. Combined Table 1 Results (7 Bounded-Error Settings &times; 100 Seeds = 700 Replicates / Signal)</h2>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Signal</th>
+            <th>Role</th>
+            <th class="num">Paper Raw / Rob</th>
+            <th class="num">Ours Raw (Diam VR)</th>
+            <th class="num">Ours Rob (Diam VR)</th>
+            <th class="num">Ours Raw (Rad VR)</th>
+            <th class="num">Ours Rob (Rad VR)</th>
+            <th class="num">GLS / Fisher g / Perm</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>f<sub>1</sub></strong></td>
+            <td>periodic (detection)</td>
+            <td class="num">1.000 / 0.699</td>
+            <td class="num"><span class="pill ok">1.000</span> [0.995, 1.000]</td>
+            <td class="num"><span class="pill ok">0.714</span> [0.680, 0.747]</td>
+            <td class="num"><span class="pill warn">0.867</span> [0.840, 0.890]</td>
+            <td class="num"><span class="pill fail">0.143</span> [0.119, 0.171]</td>
+            <td class="num">1.000 / 1.000 / 1.000</td>
+          </tr>
+          <tr>
+            <td><strong>f<sub>2</sub></strong></td>
+            <td>periodic (detection)</td>
+            <td class="num">1.000 / 0.457</td>
+            <td class="num"><span class="pill ok">1.000</span> [0.995, 1.000]</td>
+            <td class="num"><span class="pill ok">0.429</span> [0.392, 0.466]</td>
+            <td class="num"><span class="pill fail">0.000</span> [0.000, 0.005]</td>
+            <td class="num"><span class="pill fail">0.000</span> [0.000, 0.005]</td>
+            <td class="num">1.000 / 1.000 / 1.000</td>
+          </tr>
+          <tr>
+            <td><strong>h<sub>1</sub></strong></td>
+            <td>clean null (false rej.)</td>
+            <td class="num">0.000 / 0.000</td>
+            <td class="num"><span class="pill ok">0.000</span> [0.000, 0.005]</td>
+            <td class="num"><span class="pill ok">0.000</span> [0.000, 0.005]</td>
+            <td class="num">0.000 [0.000, 0.005]</td>
+            <td class="num">0.000 [0.000, 0.005]</td>
+            <td class="num">1.000 / 1.000 / 1.000</td>
+          </tr>
+          <tr>
+            <td><strong>h<sub>2</sub></strong></td>
+            <td>clean null (false rej.)</td>
+            <td class="num">0.000 / 0.000</td>
+            <td class="num"><span class="pill ok">0.000</span> [0.000, 0.005]</td>
+            <td class="num"><span class="pill ok">0.000</span> [0.000, 0.005]</td>
+            <td class="num">0.000 [0.000, 0.005]</td>
+            <td class="num">0.000 [0.000, 0.005]</td>
+            <td class="num">1.000 / 1.000 / 1.000</td>
+          </tr>
+          <tr>
+            <td><strong>h<sub>3</sub></strong></td>
+            <td>clean null (false rej.)</td>
+            <td class="num">0.000 / 0.000</td>
+            <td class="num"><span class="pill ok">0.000</span> [0.000, 0.005]</td>
+            <td class="num"><span class="pill ok">0.000</span> [0.000, 0.005]</td>
+            <td class="num">0.000 [0.000, 0.005]</td>
+            <td class="num">0.000 [0.000, 0.005]</td>
+            <td class="num">1.000 / 1.000 / 1.000</td>
+          </tr>
+          <tr>
+            <td><strong>h<sub>4</sub></strong></td>
+            <td>clean null (false rej.)</td>
+            <td class="num">0.000 / 0.000</td>
+            <td class="num"><span class="pill ok">0.000</span> [0.000, 0.005]</td>
+            <td class="num"><span class="pill ok">0.000</span> [0.000, 0.005]</td>
+            <td class="num">0.000 [0.000, 0.005]</td>
+            <td class="num">0.000 [0.000, 0.005]</td>
+            <td class="num">1.000 / 1.000 / 1.000</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section>
+    <h2>3. Key Findings &amp; Sensitivity Ablations</h2>
+    <ul>
+      <li><strong>Paired-arm power loss (Diam VR):</strong> Interpolation-error inflation reduces periodic detection by <code>+0.2857</code> on f<sub>1</sub> (200 discordant replicates, exact McNemar <em>p</em> = 1.25&times;10<sup>&minus;60</sup>) and <code>+0.5714</code> on f<sub>2</sub> (400 discordant, <em>p</em> = 7.75&times;10<sup>&minus;121</sup>), with 0 false rejections across all 2,800 clean-null replicates.</li>
+      <li><strong>Out-of-table Appendix Table 3 calibration (g<sub>1</sub>, g<sub>2</sub>; 50 seeds, kept strictly separate from Table 1):</strong> Diam VR matches Table 3 (g<sub>1</sub>: <code>0.737 / 0.129</code> vs paper <code>0.791 / 0.137</code>; g<sub>2</sub>: <code>1.000 / 0.714</code> vs paper <code>1.000 / 0.714</code>), while Rad VR collapses g<sub>1</sub> to <code>0.000 / 0.000</code> and g<sub>2</sub> robust to <code>0.143</code>.</li>
+      <li><strong>Grid-endpoint aliasing ablation (<code>endpoint=True</code>, 50 seeds):</strong> Both <code>endpoint=False</code> and <code>endpoint=True</code> yield <code>N=400, n=336</code>, but <code>endpoint=True</code> has 67.032 steps/period (near-integer aliasing across 5 periods), dropping f<sub>2</sub> robust detection (Diam VR) from <code>0.429</code> to <code>0.194</code> [0.156, 0.239].</li>
+      <li><strong>Unrecovered minor details:</strong> Official author code is unavailable; small gaps in f<sub>1</sub>/f<sub>2</sub> robust rates (<code>0.714</code> vs <code>0.699</code>, <code>0.429</code> vs <code>0.457</code>) likely stem from minor grid/noise choices near the &sigma;=0.05 boundary.</li>
+    </ul>
+  </section>
+
+  <footer>
+    Browse all raw files, logs, and CSVs in the <strong>Files</strong> tab above. Full report: <a href="./RESULTS.md">RESULTS.md</a>.
+  </footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,61 @@
+{
+  "signals": [
+    "g1",
+    "g2"
+  ],
+  "noise_settings": [
+    [
+      "none",
+      0.0
+    ],
+    [
+      "uniform",
+      0.02
+    ],
+    [
+      "uniform",
+      0.05
+    ],
+    [
+      "uniform",
+      0.1
+    ],
+    [
+      "trunc_gauss",
+      0.02
+    ],
+    [
+      "trunc_gauss",
+      0.05
+    ],
+    [
+      "trunc_gauss",
+      0.1
+    ]
+  ],
+  "seeds": 50,
+  "m": 20,
+  "Xi": 1.2566370614359172,
+  "tau": 0.059839860068377014,
+  "T_end": 7.479982508547127,
+  "N": 400,
+  "n_anchors": 336,
+  "delta_N": 0.018699956271368556,
+  "b": 120,
+  "B": 500,
+  "alpha": 0.05,
+  "grid_mode": "ep_false",
+  "trunc_scale_factor": 0.5,
+  "n_perm": 200,
+  "base_seed": 2026,
+  "workers": 2,
+  "elapsed_seconds": 337.31988525390625,
+  "versions": {
+    "python": "3.12.3",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "ripser": "0.6.15",
+    "astropy": "8.0.3",
+    "pandas": "3.1.2"
+  }
+}
